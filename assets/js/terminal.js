@@ -427,7 +427,7 @@
     if (cmd === 'download' || cmd === 'cv' || cmd === 'resume') {
       appendLine('<span class="text-emerald-400">📥 Memulai pengunduhan CV...</span>');
       const link = document.createElement('a');
-      link.href = 'assets/docs/Naufal_Fikri_CV_ATS.pdf?v=20261125-2324';
+      link.href = 'assets/docs/Naufal_Fikri_CV_ATS.pdf?v=20261129-2110';
       link.download = 'Naufal_Fikri_CV_ATS.pdf';
       document.body.appendChild(link);
       link.click();
